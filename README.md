@@ -161,7 +161,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (25 KB)
+[Node.js](examples/nodejs/ask.mjs) · [cURL](examples/curl/ask.sh) · [Output sample](output-samples/ask.json) (43 KB)
 
 ### Measure brand visibility in an answer
 
@@ -205,7 +205,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (34 KB)
+[Node.js](examples/nodejs/brand-visibility.mjs) · [cURL](examples/curl/brand-visibility.sh) · [Output sample](output-samples/brand-visibility.json) (23 KB)
 
 ### List Bing markets
 
@@ -242,7 +242,7 @@ A real response from `GET /v1/copilot/ask`, trimmed to the first items of each l
   "country": "US",
   "market": "en-US",
   "cached": false,
-  "answer": "The Sony WH‑1000XM6 are widely rated as the best overall noise‑cancelling headphones in 2026 thanks to their exceptional ANC performance, balanced sound, and long battery life.\n\n🥇 Top Overall Pick: Sony WH‑1000XM6\nThe So…",
+  "answer": "The Sony WH‑1000XM6 are the best overall noise‑cancelling headphones in 2026 thanks to their class‑leading ANC, balanced sound, and long battery life.\n\nIf you want the short version: Sony WH‑1000XM6 deliver the strongest…",
   "citations": [
     {
       "url": "https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling",
@@ -251,25 +251,25 @@ A real response from `GET /v1/copilot/ask`, trimmed to the first items of each l
       "domain": "rtings.com",
       "site_name": "RTINGS.com",
       "ref_index": 1,
-      "start_index": 214,
-      "end_index": 416,
-      "matched_text": "The Sony WH‑1000XM6 consistently rank as the strongest ANC performer tested, blocking low‑frequency engine rumble, high‑pitched HVAC noise, and mid‑range office chatter more effectively than competitors"
+      "start_index": 391,
+      "end_index": 486,
+      "matched_text": "The Sony WH‑1000XM6 are rated the best noise‑cancelling headphones tested in 2026 by RTINGS.com"
     },
     {
-      "url": "https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling",
-      "title": "The 6 Best Noise Cancelling Headphones of 2026 - RTINGS.com",
-      "snippet": "The Sony WH-1000XM6 are the best noise cancelling headphones we've tested, and they have remarkable overall noise isolation performance.",
-      "domain": "rtings.com",
-      "site_name": "RTINGS.com",
-      "ref_index": 1,
-      "start_index": 417,
-      "end_index": 468,
-      "matched_text": ". They deliver over 31 hours of ANC‑on battery life"
+      "url": "https://www.slashgear.com/2314461/best-active-noise-cancelling-headphones-2026/",
+      "title": "10 Of The Best Active Noise Cancelling Headphones You Can Buy In 2026",
+      "snippet": "These noise-cancelling headphones keep the world out while offering impressive sound quality, lasting comfort, and long battery life.",
+      "domain": "slashgear.com",
+      "site_name": "SlashGear",
+      "ref_index": 3,
+      "start_index": 487,
+      "end_index": 697,
+      "matched_text": ". Their ANC blocks low‑frequency rumble, high‑pitched HVAC noise, and mid‑range chatter more effectively than most competitors. SlashGear also highlights their dynamic, detailed audio and excellent call quality"
     }
   ],
   "source_domains": [
     "rtings.com",
-    "trustedreviews.com"
+    "slashgear.com"
   ]
 }
 ```
